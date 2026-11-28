@@ -3,7 +3,7 @@
 [![CI](https://github.com/agudeloromero/limma-deg-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/agudeloromero/limma-deg-explorer/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/agudeloromero/limma-deg-explorer)](https://github.com/agudeloromero/limma-deg-explorer/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/1202665873.svg)](https://doi.org/10.5281/zenodo.24504305)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24504305-blue)](https://doi.org/10.5281/zenodo.24504305)
 
 Parallel **R Shiny** and **Python Shiny** applications for exploring limma differential
 expression results and Gene Ontology (GO) enrichment. Companion code for the manuscript:
