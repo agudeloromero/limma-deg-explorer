@@ -5,7 +5,7 @@
 #   open http://localhost:3838
 # The release workflow sets R_VERSION to the version recorded in renv.lock.
 
-ARG R_VERSION=4.4.3
+ARG R_VERSION=4.5.1
 FROM rocker/shiny:${R_VERSION}
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
